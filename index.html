@@ -6,12 +6,12 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; script-src 'self'; connect-src 'self' https://formsubmit.co/ajax/sales@neonshellagency.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co/sales@neonshellagency.com; frame-ancestors 'none'">
   <title>LED Billboard Truck Rental with Driver | Neon Shell</title>
-  <meta name="description" content="LED billboard truck rental and CyberDeck '25 Screens with a driver in LA, SF Bay Area, San Diego, Austin, Dallas, Seattle, Scottsdale and Las Vegas.">
+  <meta name="description" content="LED billboard trucks and CyberDeck '25 Screens with a driver in SF Bay Area, LA, San Diego, Austin, Dallas, Fort Worth, Seattle, Scottsdale and Las Vegas.">
   <link rel="canonical" href="https://neonshellagency.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Neon Shell">
   <meta property="og:title" content="LED Billboard Truck Rental with Driver | Neon Shell">
-  <meta property="og:description" content="LED billboard truck rental and CyberDeck '25 Screens with a driver. Includes truck, driver, 8–12 hours of looped playback and GPS tracking.">
+  <meta property="og:description" content="LED billboard trucks and CyberDeck '25 Screens with a driver in SF Bay Area, LA, San Diego, Austin, Dallas, Fort Worth, Seattle, Scottsdale and Las Vegas.">
   <meta property="og:image" content="https://neonshellagency.com/assets/og-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@NeonShellAgency">
   <meta name="twitter:title" content="LED Billboard Truck Rental with Driver | Neon Shell">
-  <meta name="twitter:description" content="LED billboard truck rental with a driver. Includes truck, driver, 8–12 hours of looped playback and GPS tracking.">
+  <meta name="twitter:description" content="LED billboard trucks and CyberDeck '25 Screens with a driver in SF Bay Area, LA, San Diego, Austin, Dallas, Fort Worth, Seattle, Scottsdale and Las Vegas.">
   <meta name="twitter:image" content="https://neonshellagency.com/assets/og-card.jpg">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -863,6 +863,67 @@
     .cyberdeck-section .cyberdeck-body:last-of-type { margin-bottom: 0; }
     .cyberdeck-section .cta-pair { margin-top: var(--space-3); }
 
+
+    .markets-sub a,
+    .markets a,
+    .faq-sec a,
+    .cyberdeck-section a,
+    .markets-nav a {
+      color: var(--cyan);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-shadow: 0 0 10px rgba(34, 211, 238, 0.4);
+    }
+    .markets-sub a:hover,
+    .markets-sub a:focus-visible,
+    .markets a:hover,
+    .markets a:focus-visible,
+    .faq-sec a:hover,
+    .faq-sec a:focus-visible,
+    .cyberdeck-section a:hover,
+    .cyberdeck-section a:focus-visible,
+    .markets-nav a:hover,
+    .markets-nav a:focus-visible {
+      color: var(--lavender);
+      outline: none;
+    }
+    .markets a { color: var(--lavender); }
+    .faq-sec details {
+      margin: 0 0 0.75rem;
+      padding: 0.85rem 1rem;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    .faq-sec summary {
+      cursor: pointer;
+      list-style: none;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+    .faq-sec summary::-webkit-details-marker { display: none; }
+    .faq-sec summary h3 {
+      font-size: clamp(0.9rem, 2.6vw, 0.95rem);
+      font-weight: 600;
+      color: var(--lavender);
+      text-shadow: 0 0 8px rgba(216, 180, 254, 0.3);
+      letter-spacing: 0.02em;
+    }
+    .faq-sec details[open] summary h3 { color: var(--cyan); }
+    .faq-sec details p {
+      margin-top: 0.55rem;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    .markets-nav {
+      margin: 0.85rem 0 0.35rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .cyberdeck-section .cyberdeck-body a { color: #7af3ff; }
+
     /* Short phone viewports: keep Get my quote clear of the sticky bar */
     @media (max-width: 430px) and (max-height: 720px) {
       .quote-sec { margin-top: var(--space-3); scroll-margin-top: 0; }
@@ -886,86 +947,79 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Neon Shell",
-  "alternateName": "Neon Shell Agency",
-  "url": "https://neonshellagency.com/",
-  "logo": "https://neonshellagency.com/assets/og-card.jpg",
-  "image": "https://neonshellagency.com/assets/og-card.jpg",
-  "description": "LED billboard truck rental and CyberDeck '25 Screens with a driver. Includes truck, driver, 8–12 hours of looped playback and GPS tracking.",
-  "email": "sales@neonshellagency.com",
-  "telephone": "+14244242034",
-  "areaServed": [
+  "@graph": [
     {
-      "@type": "Place",
-      "name": "San Francisco Bay Area"
+      "@type": "LocalBusiness",
+      "@id": "https://neonshellagency.com/#business",
+      "name": "Neon Shell",
+      "alternateName": "Neon Shell Agency",
+      "url": "https://neonshellagency.com/",
+      "logo": "https://neonshellagency.com/assets/og-card.jpg",
+      "image": "https://neonshellagency.com/assets/og-card.jpg",
+      "description": "LED billboard truck rental and CyberDeck '25 Screens with a driver. Includes the truck, a driver, 8–12 hours of looped playback and GPS tracking.",
+      "email": "sales@neonshellagency.com",
+      "telephone": "+14244242034",
+      "areaServed": [
+        { "@type": "Place", "name": "San Francisco Bay Area" },
+        { "@type": "City", "name": "San Francisco" },
+        { "@type": "Place", "name": "Los Angeles" },
+        { "@type": "Place", "name": "San Diego" },
+        { "@type": "Place", "name": "Austin" },
+        { "@type": "Place", "name": "Dallas" },
+        { "@type": "Place", "name": "Fort Worth" },
+        { "@type": "Place", "name": "Seattle" },
+        { "@type": "Place", "name": "Scottsdale" },
+        { "@type": "Place", "name": "Las Vegas" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/neonshellagency",
+        "https://x.com/NeonShellAgency"
+      ]
     },
     {
-      "@type": "Place",
-      "name": "Los Angeles"
+      "@type": "WebSite",
+      "@id": "https://neonshellagency.com/#website",
+      "url": "https://neonshellagency.com/",
+      "name": "Neon Shell",
+      "alternateName": "Neon Shell Agency",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://neonshellagency.com/#business" }
     },
     {
-      "@type": "Place",
-      "name": "San Diego"
+      "@type": "Service",
+      "@id": "https://neonshellagency.com/#led-billboard-truck-rental",
+      "name": "LED Billboard Truck Rental",
+      "serviceType": "LED billboard truck rental",
+      "description": "LED billboard truck rental with a driver, 8–12 hours of looped playback and GPS tracking. Parked or mobile.",
+      "provider": { "@id": "https://neonshellagency.com/#business" },
+      "areaServed": [{ "@type": "Place", "name": "San Francisco Bay Area" }, { "@type": "City", "name": "San Francisco" }, { "@type": "Place", "name": "Los Angeles" }, { "@type": "Place", "name": "San Diego" }, { "@type": "Place", "name": "Austin" }, { "@type": "Place", "name": "Dallas" }, { "@type": "Place", "name": "Fort Worth" }, { "@type": "Place", "name": "Seattle" }, { "@type": "Place", "name": "Scottsdale" }, { "@type": "Place", "name": "Las Vegas" }]
     },
     {
-      "@type": "Place",
-      "name": "Austin"
+      "@type": "Service",
+      "@id": "https://neonshellagency.com/#cyberdeck-25-screens",
+      "name": "CyberDeck '25 Screens",
+      "serviceType": "LED event screen truck",
+      "description": "CyberDeck '25 Screens is Neon Shell's LED billboard truck for events, with a large fold-out video screen. Includes the truck, a driver and GPS tracking.",
+      "provider": { "@id": "https://neonshellagency.com/#business" }
     },
     {
-      "@type": "Place",
-      "name": "Dallas"
-    },
-    {
-      "@type": "Place",
-      "name": "Fort Worth"
-    },
-    {
-      "@type": "Place",
-      "name": "Seattle"
-    },
-    {
-      "@type": "Place",
-      "name": "Scottsdale"
-    },
-    {
-      "@type": "Place",
-      "name": "Arizona"
-    },
-    {
-      "@type": "Place",
-      "name": "Las Vegas"
-    },
-    {
-      "@type": "Place",
-      "name": "Nevada"
+      "@type": "FAQPage",
+      "@id": "https://neonshellagency.com/#faq",
+      "url": "https://neonshellagency.com/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is an LED billboard truck?", "acceptedAnswer": { "@type": "Answer", "text": "An LED billboard truck is a truck carrying bright LED video screens that play your ad on a loop. Neon Shell trucks run parked or mobile and come with a driver." } },
+        { "@type": "Question", "name": "What is included with a Neon Shell billboard truck?", "acceptedAnswer": { "@type": "Answer", "text": "Every booking includes the truck, a driver, 8–12 hours of looped playback and GPS tracking." } },
+        { "@type": "Question", "name": "What are CyberDeck '25 Screens?", "acceptedAnswer": { "@type": "Answer", "text": "CyberDeck '25 Screens is Neon Shell's LED billboard truck for events, with a large video screen that folds out for crowds. It includes the truck, a driver and GPS tracking." } },
+        { "@type": "Question", "name": "What formats can I book?", "acceptedAnswer": { "@type": "Answer", "text": "Anchor is parked at a venue gate, storefront, launch line or fan zone. Cruise runs mobile loops by neighborhood, freeway and daypart. Convoy puts two or more trucks in formation. CyberDeck '25 Screens is the fold-out event screen." } },
+        { "@type": "Question", "name": "Do you offer LED billboard trucks in San Francisco?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The SF Bay Area is a Neon Shell market and San Francisco is our priority market. San Francisco regulates advertising vehicles on its streets, so we confirm what is possible for your location, dates and message before you book." } },
+        { "@type": "Question", "name": "Are billboard trucks allowed on San Francisco streets?", "acceptedAnswer": { "@type": "Answer", "text": "San Francisco Police Code § 680 prohibits operating commercial advertising vehicles on city streets and states that it is not meant to regulate non-commercial speech. SF Transportation Code § 7.2.81 prohibits parking a vehicle to display a commercial advertising sign on public streets or in public or private parking lots. This is a summary, not legal advice." } },
+        { "@type": "Question", "name": "Which markets does Neon Shell serve?", "acceptedAnswer": { "@type": "Answer", "text": "Neon Shell serves the SF Bay Area, Los Angeles, San Diego, Austin, Dallas, Fort Worth, Seattle, Scottsdale and Las Vegas." } },
+        { "@type": "Question", "name": "How far ahead should I book?", "acceptedAnswer": { "@type": "Answer", "text": "Same-day booking is possible when a truck is open. For conference weeks and big event dates, earlier is better. Send your dates and we will confirm availability." } },
+        { "@type": "Question", "name": "Can I change my ad during the run?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Creative can be swapped mid-run when needed. You can bring your own creative or let us handle it." } },
+        { "@type": "Question", "name": "Do local street rules affect my booking?", "acceptedAnswer": { "@type": "Answer", "text": "They can. Several cities regulate advertising vehicles, including San Francisco, Austin, Dallas and Seattle. We plan each route or parking spot around local rules and confirm the details with you before you book. This is not legal advice." } },
+        { "@type": "Question", "name": "How do I get a quote?", "acceptedAnswer": { "@type": "Answer", "text": "Use the quote form on the Neon Shell homepage, call (424) 424-2034 or email sales@neonshellagency.com." } }
+      ]
     }
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Neon Shell services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "LED Billboard Truck Rental",
-          "description": "LED billboard truck rental with a driver, 8–12 hours of looped playback and GPS tracking."
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "CyberDeck '25 Screens",
-          "description": "CyberDeck '25 Screens: Neon Shell's LED billboard truck with a large fold-out video screen for events."
-        }
-      }
-    ]
-  },
-  "sameAs": [
-    "https://www.instagram.com/neonshellagency",
-    "https://x.com/NeonShellAgency"
   ]
 }
   </script>
@@ -1013,7 +1067,7 @@
 
       <p class="tagline">Sell the moment. We bring the truck.</p>
       <h1 class="glow">LED Billboard Truck Rental, Driver Included<span class="cursor" aria-hidden="true"></span></h1>
-      <p class="markets-sub">SF Bay Area · Los Angeles · San Diego · Austin · Dallas · Fort Worth · Seattle · Scottsdale · Las Vegas</p>
+      <p class="markets-sub"><a href="/san-francisco/">SF Bay Area</a> · Los Angeles · San Diego · Austin · Dallas · Fort Worth · Seattle · Scottsdale · Las Vegas</p>
       <div class="cta-row">
         <a class="cta beeper" href="#quote">Request a Quote</a>
         <a class="cta cta-secondary" href="tel:+14244242034" aria-label="Call (424) 424-2034">(424) 424-2034</a>
@@ -1140,6 +1194,7 @@
       <h2 id="cyberdeck-heading">CyberDeck '25 Screens</h2>
       <p class="cyberdeck-body">CyberDeck '25 Screens is Neon Shell's LED billboard truck for events.</p>
       <p class="cyberdeck-body">Available in the SF Bay Area, Los Angeles, San Diego, Austin, Dallas, Fort Worth, Seattle, Scottsdale and Las Vegas.</p>
+      <p class="cyberdeck-body"><a href="/san-francisco/">CyberDeck '25 Screens in San Francisco</a></p>
       <p class="cyberdeck-body">Includes the truck, a driver and GPS tracking.</p>
       <div class="cta-pair">
         <a class="cta" href="#quote" data-quote-intent="CyberDeck Big Game">Book for Big Game Week now</a>
@@ -1214,8 +1269,73 @@
     </div>
     <section>
       <h2>Current Markets</h2>
-      <p class="markets"><span>SF / Bay Area</span> · <span>Los Angeles</span> · <span>San Diego</span> · <span>Austin</span> · <span>Dallas</span> · <span>Fort Worth</span> · <span>Seattle</span> · <span>Scottsdale</span> · <span>Las Vegas</span></p>
+      <p class="markets"><span><a href="/san-francisco/">SF / Bay Area</a></span> · <span>Los Angeles</span> · <span>San Diego</span> · <span>Austin</span> · <span>Dallas</span> · <span>Fort Worth</span> · <span>Seattle</span> · <span>Scottsdale</span> · <span>Las Vegas</span></p>
     </section>
+
+    <section class="faq-sec" id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Questions about LED billboard trucks</h2>
+
+      <details open>
+        <summary><h3>What is an LED billboard truck?</h3></summary>
+        <p>An LED billboard truck is a truck carrying bright LED video screens that play your ad on a loop. Neon Shell trucks run parked or mobile and come with a driver.</p>
+      </details>
+
+      <details>
+        <summary><h3>What is included with a Neon Shell billboard truck?</h3></summary>
+        <p>Every booking includes the truck, a driver, 8–12 hours of looped playback and GPS tracking.</p>
+      </details>
+
+      <details>
+        <summary><h3>What are CyberDeck '25 Screens?</h3></summary>
+        <p>CyberDeck '25 Screens is Neon Shell's LED billboard truck for events, with a large video screen that folds out for crowds. It includes the truck, a driver and GPS tracking.</p>
+      </details>
+
+      <details>
+        <summary><h3>What formats can I book?</h3></summary>
+        <p>Anchor is parked at a venue gate, storefront, launch line or fan zone. Cruise runs mobile loops by neighborhood, freeway and daypart. Convoy puts two or more trucks in formation. CyberDeck '25 Screens is the fold-out event screen.</p>
+      </details>
+
+      <details>
+        <summary><h3>Do you offer LED billboard trucks in San Francisco?</h3></summary>
+        <p>Yes. The SF Bay Area is a Neon Shell market and San Francisco is our priority market. San Francisco regulates advertising vehicles on its streets, so we confirm what is possible for your location, dates and message before you book. See our <a href="/san-francisco/">San Francisco page</a>.</p>
+      </details>
+
+      <details>
+        <summary><h3>Are billboard trucks allowed on San Francisco streets?</h3></summary>
+        <p>San Francisco Police Code § 680 prohibits operating commercial advertising vehicles on city streets and states that it is not meant to regulate non-commercial speech. SF Transportation Code § 7.2.81 prohibits parking a vehicle to display a commercial advertising sign on public streets or in public or private parking lots. This is a summary, not legal advice.</p>
+      </details>
+
+      <details>
+        <summary><h3>Which markets does Neon Shell serve?</h3></summary>
+        <p>Neon Shell serves the SF Bay Area, Los Angeles, San Diego, Austin, Dallas, Fort Worth, Seattle, Scottsdale and Las Vegas.</p>
+      </details>
+
+      <details>
+        <summary><h3>How far ahead should I book?</h3></summary>
+        <p>Same-day booking is possible when a truck is open. For conference weeks and big event dates, earlier is better. Send your dates and we will confirm availability.</p>
+      </details>
+
+      <details>
+        <summary><h3>Can I change my ad during the run?</h3></summary>
+        <p>Yes. Creative can be swapped mid-run when needed. You can bring your own creative or let us handle it.</p>
+      </details>
+
+      <details>
+        <summary><h3>What creative specs do you need?</h3></summary>
+        <p>Send your creative at the Approve step and sign off on it before it runs.</p>
+      </details>
+
+      <details>
+        <summary><h3>Do local street rules affect my booking?</h3></summary>
+        <p>They can. Several cities regulate advertising vehicles, including San Francisco, Austin, Dallas and Seattle. We plan each route or parking spot around local rules and confirm the details with you before you book. This is not legal advice.</p>
+      </details>
+
+      <details>
+        <summary><h3>How do I get a quote?</h3></summary>
+        <p>Use the <a href="#quote">quote form</a>, call (424) 424-2034 or email sales@neonshellagency.com.</p>
+      </details>
+    </section>
+
 
     <div class="cta-pair">
       <a class="cta" href="#quote">Request a Quote</a>
@@ -1255,6 +1375,7 @@
 
     <footer>
       <p class="quote glow">The medium is the message</p>
+      <p class="markets-nav">Markets: <a href="/san-francisco/">San Francisco</a></p>
       <div class="cta-row">
         <a class="cta cta-call-glow" href="tel:+14244242034" aria-label="Call (424) 424-2034">(424) 424-2034</a>
         <a class="cta" href="#quote">Request a Quote</a>
